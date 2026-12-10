@@ -5,17 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio website for Reflex Murunga — web development, graphic design, video editing and digital creativity.">
   <title>Reflex Murunga | Portfolio</title>
+  <link rel="preload" as="image" href="assets/profile.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/icon-Photoroom.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
-  <link rel="shortcut icon" href="assets/icon-Photoroom.png">
+  <link rel="shortcut icon" href="assets/icon-Photoroom.webp" type="image/webp">
 </head>
 <body>
   <header class="header" id="home">
     <nav class="nav container">
-      <a class="brand" href="#home"><span><img src="assets/icon-Photoroom.png" alt=""></span> Reflex Murunga</a>
+      <a class="brand" href="#home"><span><img src="assets/icon-Photoroom.webp" alt="" width="500" height="500"></span> Reflex Murunga</a>
       <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><i class="fa fa-bars"></i></button>
       <div class="nav-links">
         <a href="#about">About</a>
@@ -55,10 +58,10 @@
           <div class="orbit orbit-one"></div>
           <div class="orbit orbit-two"></div>
           <div class="photo-card">
-            <img src="assets/profile.jpg" alt="Portrait of Reflex Murunga">
+            <img src="assets/profile.webp" alt="Portrait of Reflex Murunga" width="820" height="1230" fetchpriority="high">
           </div>
           <div class="floating-image">
-            <img src="assets/mouse-Photoroom.png" alt="Creative icon" class="floating-icon">
+            <img src="assets/mouse-Photoroom.webp" alt="Creative icon" class="floating-icon" width="736" height="736">
           </div>
           <div class="photo-tag">REFLEX MURUNGA</div>
           <div class="floating-note"><span>✦</span> Creative + Technical</div>
@@ -183,7 +186,8 @@
 
         <div class="project-grid">
           <article class="project-card featured">
-            <div class="project-image system" style="background-image: url('assets/hotel-management.png');background-size: cover;background-position: center;background-repeat: no-repeat;">
+            <div class="project-image system">
+              <img src="assets/hotel-management.webp" alt="Hotel Management System preview" width="1280" height="720" loading="lazy" decoding="async">
               <span>HOTEL MANAGEMENT SYSTEM</span>
             </div>
             <div class="project-content">
@@ -196,7 +200,8 @@
           </article>
 
           <article class="project-card">
-            <div class="project-image cyber" style="background-image: url('assets/reflitetech\ \(1\).png');background-size: cover;background-position: center;background-repeat: no-repeat;">
+            <div class="project-image cyber">
+              <img src="assets/reflitetech.webp" alt="Reflite Cyberspace preview" width="1280" height="720" loading="lazy" decoding="async">
               <span>REFLITE CYBERSPACE</span>
             </div>
             <div class="project-content">
@@ -346,6 +351,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
