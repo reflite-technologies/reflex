@@ -36,11 +36,11 @@ document.querySelectorAll("[data-placeholder]").forEach(el => {
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const motionTargets = document.querySelectorAll(
-  ".section-label, .section h2, .about-copy, .skill-card, .timeline-item, .section-head, .project-card, .gallery-card, .quote, .contact-form"
+  ".section-label, .section h2, .about-copy, .skill-card, .timeline-item, .experience-card, .section-head, .project-card, .gallery-card, .quote, .contact-form"
 );
 motionTargets.forEach((element, index) => {
   element.classList.add("reveal");
-  if (element.matches(".skill-card, .project-card, .gallery-card")) {
+  if (element.matches(".skill-card, .experience-card, .project-card, .gallery-card")) {
     element.classList.add(`reveal-delay-${(index % 3) + 1}`);
   }
 });

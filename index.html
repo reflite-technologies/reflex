@@ -16,7 +16,7 @@
   <link rel="shortcut icon" href="assets/icon-Photoroom.webp" type="image/webp">
 </head>
 <body>
-  <header class="header" id="home">
+  <header class="header" >
     <nav class="nav container">
       <a class="brand" href="#home"><span><img src="assets/icon-Photoroom.webp" alt="" width="500" height="500"></span> Reflex Murunga</a>
       <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><i class="fa fa-bars"></i></button>
@@ -24,6 +24,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#gallery">Gallery</a>
         <a href="#contact">Contact</a>
@@ -32,7 +33,7 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">PORTFOLIO • DIGITAL CREATIVE • TECHNOLOGY</p>
@@ -73,14 +74,14 @@
             <div class="statistics">
               <div class="stat">
                 <strong>5+</strong>
-                <span>Experience</span>
-              </div>
-              <div class="stat">
-                <strong>100+</strong>
-                <span>LinkedIn connections</span>
+                <span>Years Experience</span>
               </div>
               <div class="stat">
                 <strong>50+</strong>
+                <span>LinkedIn connections</span>
+              </div>
+              <div class="stat">
+                <strong>10+</strong>
                 <span>Projects completed</span>
               </div>
             </div>
@@ -159,39 +160,92 @@
       <div class="container">
         <p class="section-label">03 — EDUCATION</p>
         <h2>My learning journey</h2>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="dot"></div>
-            <div>
-              <span class="time">CURRENT</span>
-              <h3>Kisii University</h3>
-              <p>Psychology degree studies.</p>
+        <div class="education-grid">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div>
+                <span class="time">CURRENT</span>
+                <h3>Kisii University</h3>
+                <p>Psychology degree studies.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div>
+                <span class="time">CERTIFICATION</span>
+                <h3>Vihiga College of Business and Technical Training</h3>
+                <p>IC3 certificate and continued development of digital skills.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div>
+                <span class="time">SECONDARY</span>
+                <h3>Vihiga Friends High School</h3>
+                <p>Secondary education.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="dot"></div>
+              <div>
+                <span class="time">PRIMARY</span>
+                <h3>Kaimosi Primary School</h3>
+                <p>Primary education.</p>
+              </div>
             </div>
           </div>
-          <div class="timeline-item">
-            <div class="dot"></div>
-            <div>
-              <span class="time">CERTIFICATION</span>
-              <h3>Vihiga College of Business and Technical Training</h3>
-              <p>IC3 certificate and continued development of digital skills.</p>
+          <figure class="education-image">
+            <img src="assets/education-portrait.jpg" alt="Reflex Murunga education portrait" loading="lazy">
+            <figcaption>Learning, growing and building</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <p class="section-label">04 — EXPERIENCE</p>
+        <h2>Roles and responsibilities</h2>
+        <div class="experience-grid">
+          <article class="experience-card">
+            <div class="experience-image">
+              <i class="fa fa-building" aria-hidden="true"></i>
+              <span></span>
             </div>
-          </div>
-          <div class="timeline-item">
-            <div class="dot"></div>
-            <div>
-              <span class="time">SECONDARY</span>
-              <h3>Vihiga Friends High School</h3>
-              <p>Secondary education.</p>
+            <div class="experience-content">
+              <span class="experience-duration">2+ YEARS</span>
+              <h3>Founder &amp; CEO</h3>
+              <p class="experience-company">Reflite Technologies</p>
+              <p>Leading digital projects, technology services and creative solutions for businesses and individuals.</p>
             </div>
-          </div>
-          <div class="timeline-item">
-            <div class="dot"></div>
-            <div>
-              <span class="time">PRIMARY</span>
-              <h3>Kaimosi Primary School</h3>
-              <p>Primary education.</p>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-image">
+              <i class="fa fa-chalkboard-user" aria-hidden="true"></i>
+              <span></span>
             </div>
-          </div>
+            <div class="experience-content">
+              <span class="experience-duration">2+ YEARS</span>
+              <h3>Computer Teacher</h3>
+              <p class="experience-company">Friends Senior School Shamakhokho</p>
+              <p>Teaching computer skills and supporting students with practical digital learning and technology.</p>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-image">
+              <i class="fa fa-code" aria-hidden="true"></i>
+              <span></span>
+            </div>
+            <div class="experience-content">
+              <span class="experience-duration">2+ YEARS</span>
+              <h3>Developer</h3>
+              <p class="experience-company">Reflite Technologies</p>
+              <p>Building and maintaining web applications, systems and digital products for clients and internal projects.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -200,7 +254,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-label">04 — PROJECTS</p>
+            <p class="section-label">05 — PROJECTS</p>
             <h2>Selected work</h2>
           </div>
           <p class="muted">Add screenshots, live links and GitHub links as projects are completed.</p>
@@ -237,6 +291,7 @@
 
           <article class="project-card">
             <div class="project-image creative">
+              <img src="assets/project-images/creative-media.jpg" alt="Design and video creative media project" width="1080" height="1080" loading="lazy" decoding="async">
               <span>CREATIVE WORK</span>
             </div>
             <div class="project-content">
@@ -262,7 +317,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-label">05 — PROJECT GALLERY</p>
+            <p class="section-label">06 — PROJECT GALLERY</p>
             <h2>Work in pictures</h2>
           </div>
           <p class="gallery-intro">A visual look at selected projects. Add your screenshots to the image paths shown below.</p>
@@ -334,7 +389,7 @@
     <section class="section contact-section" id="contact">
       <div class="container contact-grid">
         <div>
-          <p class="section-label">06 — CONTACT</p>
+          <p class="section-label">07 — CONTACT</p>
           <h2>Let's create something.</h2>
           <p class="contact-text">
             Have a website, design, video or digital project in mind? Get in touch.
