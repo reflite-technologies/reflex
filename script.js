@@ -4,15 +4,26 @@ const navLinks = document.querySelector(".nav-links");
 menuBtn?.addEventListener("click", () => {
   const open = navLinks.classList.toggle("open");
   menuBtn.setAttribute("aria-expanded", open);
-  menuBtn.textContent = open ? "×" : "☰";
+  menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  menuBtn.innerHTML = open ? '<i class="fa fa-times"></i>' : '<i class="fa fa-bars"></i>';
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("open");
     menuBtn?.setAttribute("aria-expanded", "false");
-    if (menuBtn) menuBtn.textContent = "☰";
+    menuBtn?.setAttribute("aria-label", "Open menu");
+    if (menuBtn) menuBtn.innerHTML = '<i class="fa fa-bars"></i>';
   });
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && navLinks?.classList.contains("open")) {
+    navLinks.classList.remove("open");
+    menuBtn?.setAttribute("aria-expanded", "false");
+    menuBtn?.setAttribute("aria-label", "Open menu");
+    if (menuBtn) menuBtn.innerHTML = '<i class="fa fa-bars"></i>';
+  }
 });
 
 document.querySelectorAll("[data-placeholder]").forEach(el => {
@@ -74,8 +85,51 @@ const speechInput = document.querySelector(".speech-input");
 const speechBtn = document.querySelector(".speech-btn");
 
 speechBtn?.addEventListener("click", () => {
-  const message = speechInput.value;
+  const message = speechInput?.value ?? "";
   if (message.trim()) {
     speechSynthesis.speak(new SpeechSynthesisUtterance("wow reflex this is cool: " + message));
   }
 });
+
+const likeCheckbox = document.getElementById("Like");
+const resumeLinks = document.querySelectorAll("a.btn.resume");
+
+resumeLinks.forEach(resumeEl => {
+  resumeEl.dataset.originalText = resumeEl.textContent.trim();
+  resumeEl.dataset.originalLink = resumeEl.getAttribute("href");
+
+  resumeEl.addEventListener("mouseenter", () => {
+    if (!likeCheckbox?.checked) {
+      resumeEl.textContent = "Like first 😂";
+      resumeEl.style.cursor = "not-allowed";
+    }
+  });
+
+  resumeEl.addEventListener("mouseleave", () => {
+    if (!likeCheckbox?.checked) {
+      resumeEl.textContent = resumeEl.dataset.originalText;
+      resumeEl.style.cursor = "";
+    }
+  });
+
+  resumeEl.addEventListener("click", event => {
+    if (!likeCheckbox?.checked) event.preventDefault();
+  });
+});
+
+const syncResumeLinks = () => {
+  resumeLinks.forEach(resumeEl => {
+    if (likeCheckbox?.checked) {
+      resumeEl.classList.remove("highlight");
+      resumeEl.textContent = resumeEl.dataset.originalText;
+      resumeEl.setAttribute("href", resumeEl.dataset.originalLink);
+      resumeEl.style.cursor = "";
+    } else {
+      resumeEl.classList.add("highlight");
+      resumeEl.textContent = resumeEl.dataset.originalText;
+    }
+  });
+};
+
+likeCheckbox?.addEventListener("change", syncResumeLinks);
+syncResumeLinks();
