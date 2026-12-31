@@ -93,13 +93,14 @@
       <a class="scroll-cue" href="#about" aria-label="Scroll to About section"><span></span>SCROLL TO EXPLORE</a>
     </section>
 
-    <section class="section" id="about">
-      <div class="container two-col">
-        <div>
-          <p class="section-label">01 — ABOUT ME</p>
-          <h2>Creating, learning and building.</h2>
+    <section class="section about-section" id="about">
+      <div class="container about-layout">
+        <div class="about-visual">
+          <img src="assets/profile-dp.webp" alt="Portrait of Reflex Murunga" class="about-image" width="300" height="300">
         </div>
         <div class="about-copy">
+          <p class="section-label">01 — ABOUT ME</p>
+          <h2>Creating, learning and building.</h2>
           <p>
             I'm Reflex Murunga, a Kenyan creative and technology learner interested in
             building useful digital solutions and producing visual content.
@@ -113,9 +114,9 @@
             This portfolio is designed as a home for my work, experiments, skills and
             future projects.
           </p>
-          <div class="hero-actions">
+          <div class="hero-actions about-actions">
             <a class="btn primary" href="#projects">View My Projects</a>
-            <a class="btn secondary" href="#contact" style="color: dodgerblue;border: 2px solid dodgerblue;">Let's Connect</a>
+            <a class="btn secondary" href="#contact">Let's Connect</a>
             <a href="assets/REFLEX MURUNGA RESUME.pdf" class="btn resume" target="_blank">Download Resume</a>
           </div>
         </div>
@@ -195,10 +196,20 @@
               </div>
             </div>
           </div>
-          <figure class="education-image">
-            <img src="assets/education-portrait.jpg" alt="Reflex Murunga education portrait" loading="lazy">
-            <figcaption>Learning, growing and building</figcaption>
-          </figure>
+          <div class="education-gallery" style="position: relative;">
+            <figure class="education-image">
+              <img src="assets/y 1.webp" alt="Portrait of Reflex Murunga" width="768" height="1024" loading="lazy">
+              <figcaption>My learning journey</figcaption>
+            </figure>
+            <figure class="education-image">
+              <img src="assets/vigiz.png" alt="Students gathered together outdoors at school" width="768" height="1024" loading="lazy">
+              <figcaption>School memories</figcaption>
+            </figure>
+            <figure class="education-image education-image--childhood">
+              <img src="assets/education-portrait.jpg" alt="Reflex Murunga as a child in school uniform" loading="lazy">
+              <figcaption>Early school days</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -257,16 +268,16 @@
             <p class="section-label">05 — PROJECTS</p>
             <h2>Selected work</h2>
           </div>
-          <p class="muted">Add screenshots, live links and GitHub links as projects are completed.</p>
+          
         </div>
 
-        <div class="project-grid">
+        <div class="project-grid" style="height:fit-content;">
           <article class="project-card featured">
             <div class="project-image system">
               <img src="assets/hotel-management.webp" alt="Hotel Management System preview" width="1280" height="720" loading="lazy" decoding="async">
               <span>HOTEL MANAGEMENT SYSTEM</span>
             </div>
-            <div class="project-content">
+            <div class="project-content" >
               <span class="project-type">WEB APPLICATION</span>
               <h3>Hotel Management System</h3>
               <p>A multi-role hotel management platform designed around guests, staff, reception, accounting, management and administration.</p>
